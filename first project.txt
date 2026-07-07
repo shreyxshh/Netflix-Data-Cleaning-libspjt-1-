@@ -1,0 +1,5 @@
+cleaning the raw data using various libraries in pandas, numpy etc
+cleaning dataset to provide it to Machine Learning model 
+using various methods to clean the data as much as possible 
+This job is done by data analyst who are given the task to clean the data which have many irregualarities
+All the main funcitons used in this file will we given at the jupyter file 
